@@ -1,111 +1,114 @@
 <div align="center">
 
-<img src="docs/icon.png" width="128" alt="Lyra simgesi">
+<img src="docs/icon.png" width="128" alt="Lyra icon">
 
 # Lyra
 
-**Windows için müzik adası.** Çalan şarkı ekranının üstünde, sözler tam ekranda yıldız yıldız, ekranın kenarları ritimle.
+**A music island for Windows.** The song you're playing sits at the top of your screen, lyrics turn into constellations, and your screen edges glow with the beat.
 
-Mac uygulaması [Needle](https://needlemac.com)'dan esinlenildi; kod, ad ve görseller sıfırdan yazıldı.
+Inspired by the Mac app [Needle](https://needlemac.com); code, name and artwork are written from scratch.
 
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows)
 ![.NET 10](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet)
 ![WPF](https://img.shields.io/badge/UI-WPF-6C3FC5)
-![Lisans: MIT](https://img.shields.io/badge/lisans-MIT-green)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+**English** · [Türkçe](README.tr.md)
+
+<img src="docs/stars.webp" width="820" alt="Full-screen lyrics in the Stars style: each sung word becomes a star of a constellation">
 
 </div>
 
 ---
 
-## Ne yapar?
+## What it does
 
-Lyra, Windows'un medya sistemini dinler. Bu yüzden **Spotify, Apple Music, tarayıcıdaki YouTube (Chrome, Edge, Firefox) ve Windows Medya Oynatıcısı** ile ek ayar gerekmeden çalışır.
+Lyra listens to Windows' own media system, so it works out of the box with **Spotify, Apple Music, YouTube in your browser (Chrome, Edge, Firefox) and Windows Media Player**.
 
-### 🏝️ Ada
-Ekranın üst ortasında duran küçük siyah bir hap.
-- **Boştayken:** saat ve hava durumu
-- **Müzik çalarken:** dönen kapak ve müzikle oynayan çubuklar
-- **Üstüne gelince:** şarkı adı ve sanatçı
-- **Tıklayınca:** kapak, ilerleme çubuğu, önceki / oynat / sonraki, o anki şarkı sözü ve 6 saatlik hava durumu
-- Yeni şarkı başlayınca birkaç saniyeliğine kendiliğinden açılır
-- İki şekli var: **Yüzen** (iPhone gibi) ve **Klasik** (ekranın kenarına yapışık)
+### 🏝️ The island
+A small black pill at the top centre of your screen.
+- **Idle:** clock and weather
+- **Playing:** spinning album cover and bars that move with the music
+- **Hover:** song title and artist
+- **Click:** cover, progress bar, previous / play / next, the current lyric line and a 6-hour forecast
+- Pops open for a few seconds when a new song starts
+- Two shapes: **Floating** (like an iPhone) and **Classic** (attached to the screen edge)
 
-### ✨ Tam ekran şarkı sözleri
-Şarkıyla eşzamanlı akan sözler ([LRCLIB](https://lrclib.net)'ten). Üç stil:
-- **Satırlar:** o anki satır büyür, diğerleri soluklaşır
-- **Büyük kelimeler:** satır kelime kelime ekrana gelir
-- **Yıldızlar:** her kelime ekranda bir yıldıza dönüşür; yıldızlar gerçek ya da uydurma takımyıldızlar gibi çizgilerle birbirine bağlanır, o an söylenen kelime büyük ve parlak yazılır
+### ✨ Full-screen lyrics
+Lyrics synced to the song (from [LRCLIB](https://lrclib.net)). Styles:
+- **Lines:** the current line grows, the rest fade back
+- **Big words:** the line appears word by word
+- **Stars (constellation):** every sung word lights up the next star of a constellation and the lines are drawn as you go. Real constellations (Orion, the Big Dipper, Scorpius, the Summer Triangle…) mix with invented ones that look just as random as the real sky (*Salamandra*, *Lanterna*, *Vultur*…). The name appears halfway through.
+- **Stars (random):** every word drops next to the previous one, wandering across the screen
 
-Arka plan seçenekleri:
-- **Beyaz şerit:** ekranın çevresinde dönen parlak bir ışık
-- **Kapak:** albüm kapağının bulanık hali
-- **Siyah**
+Backgrounds:
+- **White frame:** the album's colour behind a glowing white frame around the screen, with a light running along it
+- **Cover:** a blurred album cover
+- **Black**
 
-Üstte büyük bir saat, altta fare durunca kaybolan kontroller ve ses ayarı var. Söz ekranı açıkken ekran kararmaz.
+A big clock sits on top; controls and volume at the bottom hide when the mouse stops. The volume slider changes the playing app's own volume (Spotify, Chrome…), not your whole PC. The screen won't go to sleep while lyrics are open.
 
-<img src="docs/beyaz-serit.png" width="560" alt="Söz ekranının etrafında dönen beyaz şerit">
+### 🌈 Beat glow
+While music plays, the edges of your screen glow with the beat. Colours come from the album cover and slowly flow around the screen.
 
-### 🌈 Ritim ışığı
-Müzik çalarken ekranın kenarları ritimle yanar. Renkler albüm kapağından çıkarılır ve ekranın çevresinde yavaşça akar.
+### 💿 Desktop record
+A spinning turntable, or an aura glowing around the cover, sitting on your desktop. Drag it anywhere; double-click to play or pause.
 
-### 💿 Masaüstü plağı
-Masaüstünde duran, dönen bir pikap ya da kapağın etrafında parlayan bir aura. Sürükleyip istediğin yere koyabilirsin; çift tıklarsan şarkıyı oynatır ya da duraklatır.
+### 🖥️ Multi-monitor and game-friendly
+- The island and beat glow run separately on every monitor, including mixed scaling (e.g. 4K + 1440p).
+- Windows open on the monitor of the island you clicked.
+- If a game or full-screen video is running on a monitor, the island and glow switch off there by themselves.
 
-### 🖥️ Çoklu monitör ve oyun dostu
-- Ada ve ritim ışığı her monitörde ayrı çalışır; farklı ölçekli (ör. 4K + 1440p) monitörleri destekler.
-- Pencereler, tıkladığın adanın monitöründe açılır.
-- Bir monitörde oyun ya da tam ekran video açıksa, o monitörde ada ve ışık kendiliğinden söner.
+## Install
 
-## Kurulum
-
-[.NET 10 SDK](https://dotnet.microsoft.com/download) gerekir.
+Needs the [.NET 10 SDK](https://dotnet.microsoft.com/download).
 
 ```bash
-git clone https://github.com/KULLANICI/lyra.git
-cd lyra/Lyra
+git clone https://github.com/mehmet-esat/Lyra.git
+cd Lyra/Lyra
 dotnet build -c Release
 ```
 
-Uygulama: `Lyra\bin\Release\net10.0-windows10.0.19041.0\Lyra.exe`
+The app: `Lyra\bin\Release\net10.0-windows10.0.19041.0\Lyra.exe`
 
-Açıldığında sağ altta, saatin yanında Lyra simgesi belirir. Simgeye tıklayınca ayarlar açılır, sağ tıklayınca hızlı bir menü çıkar. Ayarlardan Windows açılınca otomatik başlatmayı da açabilirsin.
+Once it's running, the Lyra icon appears in the bottom-right corner next to the clock. Click it for settings, right-click for a quick menu. You can turn on "start with Windows" in settings.
 
-## Klavye (söz ekranında)
+## Keyboard (lyrics screen)
 
-| Tuş | İş |
+| Key | Action |
 |---|---|
-| `Boşluk` | Oynat / duraklat |
-| `←` `→` | Önceki / sonraki şarkı |
-| `↑` `↓` | Ses |
-| `Esc` | Kapat |
+| `Space` | Play / pause |
+| `←` `→` | Previous / next song |
+| `↑` `↓` | Volume |
+| `Esc` | Close |
 
-## Gizlilik
+## Privacy
 
-Hesap yok, takip yok, reklam yok. Dışarıya giden veriler:
-- **Şarkı adı ve sanatçı** → [LRCLIB](https://lrclib.net) (şarkı sözleri için)
-- **Ayarlarda yazdığın şehir** → [Open-Meteo](https://open-meteo.com) (hava durumu için)
+No account, no tracking, no ads. The only data that leaves your PC:
+- **Song title and artist** → [LRCLIB](https://lrclib.net) (for lyrics)
+- **The city you type in settings** → [Open-Meteo](https://open-meteo.com) (for weather)
 
-Ayarlar `%AppData%\Lyra\settings.json` dosyasında, sadece bu bilgisayarda durur.
+Settings live in `%AppData%\Lyra\settings.json`, only on this PC.
 
-## Teknik
+## Under the hood
 
 - C# / WPF, .NET 10
-- Çalan şarkı: Windows `GlobalSystemMediaTransportControls`
-- Ritim: hoparlörden çıkan sesin WASAPI loopback ile dinlenmesi ([NAudio](https://github.com/naudio/NAudio))
-- Ses ayarı: çalan uygulamanın kendi ses seviyesi (Windows ses karıştırıcısı)
-- Takımyıldızlar: yıldızların yaklaşık gökyüzü koordinatları (J2000) ve geleneksel çizgileri
+- Now playing: Windows `GlobalSystemMediaTransportControls`
+- Beat: WASAPI loopback of your speaker output ([NAudio](https://github.com/naudio/NAudio))
+- Volume: the playing app's session in the Windows volume mixer
+- Constellations: approximate sky coordinates (J2000) and traditional stick figures; invented ones are generated from fixed seeds, so each always has the same shape
 
-## Teşekkürler
+## Thanks
 
-- Fikir: [Needle](https://needlemac.com). Lyra bağımsız bir projedir, Needle ile bir bağı yoktur.
-- Şarkı sözleri: [LRCLIB](https://lrclib.net)
-- Hava durumu: [Open-Meteo](https://open-meteo.com) (CC BY 4.0)
-- Ses: [NAudio](https://github.com/naudio/NAudio) (MIT)
+- Idea: [Needle](https://needlemac.com). Lyra is an independent project and not affiliated with Needle.
+- Lyrics: [LRCLIB](https://lrclib.net)
+- Weather: [Open-Meteo](https://open-meteo.com) (CC BY 4.0)
+- Audio: [NAudio](https://github.com/naudio/NAudio) (MIT)
 
-## Neden "Lyra"?
+## Why "Lyra"?
 
-Lyra (Lir), adını eski bir çalgıdan alan bir takımyıldız. Hem müzik hem yıldızlar: uygulamanın iki yarısı.
+Lyra is a constellation named after an ancient stringed instrument. Music and stars: the two halves of the app.
 
-## Lisans
+## License
 
 [MIT](LICENSE)

@@ -26,7 +26,10 @@ namespace Lyra
         private static string Spaced(string s)
         {
             var sb = new System.Text.StringBuilder();
-            foreach (var ch in (s ?? "").ToUpper(new System.Globalization.CultureInfo("tr-TR")))
+            // Türkçe kurallar (i → İ) sadece Türkçe harf varsa; yoksa "Michael" → "MİCHAEL" olur
+            s ??= "";
+            var tr = s.IndexOfAny("çğıöşüÇĞİÖŞÜ".ToCharArray()) >= 0;
+            foreach (var ch in s.ToUpper(tr ? new System.Globalization.CultureInfo("tr-TR") : System.Globalization.CultureInfo.InvariantCulture))
                 sb.Append(ch == ' ' ? "   " : ch + " ");
             return sb.ToString().TrimEnd();
         }
