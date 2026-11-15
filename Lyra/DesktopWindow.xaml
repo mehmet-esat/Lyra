@@ -1,0 +1,89 @@
+<Window x:Class="Lyra.DesktopWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Lyra Masaüstü" WindowStyle="None" AllowsTransparency="True" Background="Transparent"
+        ShowInTaskbar="False" ResizeMode="NoResize" ShowActivated="False"
+        Width="380" Height="470" FontFamily="{StaticResource UiFont}" Foreground="White">
+    <Window.ContextMenu>
+        <ContextMenu>
+            <MenuItem x:Name="MiTurntable" Header="Pikap" IsCheckable="True"/>
+            <MenuItem x:Name="MiAura" Header="Aura" IsCheckable="True"/>
+            <Separator/>
+            <MenuItem x:Name="MiLyrics" Header="Şarkı sözü göster" IsCheckable="True"/>
+            <Separator/>
+            <MenuItem x:Name="MiClose" Header="Masaüstü plağını kapat"/>
+        </ContextMenu>
+    </Window.ContextMenu>
+    <Grid Background="#01000000">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="340"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- PİKAP -->
+        <Grid x:Name="TurntableView" Width="320" Height="320">
+            <Ellipse Fill="#40000000" Margin="-6,4,-6,-10">
+                <Ellipse.Effect><BlurEffect Radius="24"/></Ellipse.Effect>
+            </Ellipse>
+            <Grid x:Name="Record" RenderTransformOrigin="0.5,0.5">
+                <Grid.RenderTransform><RotateTransform x:Name="RecordSpin"/></Grid.RenderTransform>
+                <Ellipse>
+                    <Ellipse.Fill>
+                        <RadialGradientBrush>
+                            <GradientStop Color="#1A1A1C" Offset="0"/>
+                            <GradientStop Color="#0B0B0C" Offset="0.7"/>
+                            <GradientStop Color="#141416" Offset="1"/>
+                        </RadialGradientBrush>
+                    </Ellipse.Fill>
+                </Ellipse>
+                <Canvas x:Name="Grooves" IsHitTestVisible="False"/>
+                <!-- ışık yansıması -->
+                <Ellipse Opacity="0.5">
+                    <Ellipse.Fill>
+                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                            <GradientStop Color="#00FFFFFF" Offset="0.30"/>
+                            <GradientStop Color="#22FFFFFF" Offset="0.45"/>
+                            <GradientStop Color="#00FFFFFF" Offset="0.55"/>
+                            <GradientStop Color="#00FFFFFF" Offset="0.80"/>
+                            <GradientStop Color="#18FFFFFF" Offset="0.9"/>
+                        </LinearGradientBrush>
+                    </Ellipse.Fill>
+                </Ellipse>
+                <Ellipse x:Name="Label" Width="124" Height="124" Fill="#E85D3F"/>
+                <Ellipse Width="10" Height="10" Fill="#0B0B0C"/>
+            </Grid>
+            <!-- ton kolu -->
+            <Canvas IsHitTestVisible="False">
+                <Canvas x:Name="Arm" Canvas.Left="290" Canvas.Top="10" RenderTransformOrigin="0,0">
+                    <Canvas.RenderTransform><RotateTransform x:Name="ArmRot" Angle="0"/></Canvas.RenderTransform>
+                    <Ellipse Width="26" Height="26" Canvas.Left="-13" Canvas.Top="-13" Fill="#D8D8DC" Stroke="#888" StrokeThickness="1"/>
+                    <Rectangle Width="6" Height="170" Canvas.Left="-3" Canvas.Top="0" RadiusX="3" RadiusY="3" Fill="#CFCFD4"/>
+                    <Rectangle Width="16" Height="30" Canvas.Left="-8" Canvas.Top="165" RadiusX="3" RadiusY="3" Fill="#2A2A2E" Stroke="#777" StrokeThickness="1"/>
+                </Canvas>
+            </Canvas>
+        </Grid>
+
+        <!-- AURA -->
+        <Grid x:Name="AuraView" Width="320" Height="320" Visibility="Collapsed">
+            <Border x:Name="AuraGlow" CornerRadius="40" Margin="-10" RenderTransformOrigin="0.5,0.5" Opacity="0.85">
+                <Border.RenderTransform><ScaleTransform x:Name="AuraScale" ScaleX="1" ScaleY="1"/></Border.RenderTransform>
+                <Border.Effect><BlurEffect Radius="60" KernelType="Gaussian"/></Border.Effect>
+            </Border>
+            <Border x:Name="AuraCover" CornerRadius="22" Margin="30" Background="#333">
+                <Border.Effect><DropShadowEffect BlurRadius="30" ShadowDepth="6" Opacity="0.5"/></Border.Effect>
+            </Border>
+        </Grid>
+
+        <StackPanel Grid.Row="1" HorizontalAlignment="Center" Margin="12,6,12,0">
+            <TextBlock x:Name="TTitle" FontSize="17" FontWeight="SemiBold" TextAlignment="Center" TextTrimming="CharacterEllipsis">
+                <TextBlock.Effect><DropShadowEffect BlurRadius="8" ShadowDepth="1" Opacity="0.8"/></TextBlock.Effect>
+            </TextBlock>
+            <TextBlock x:Name="TArtist" FontSize="13" Opacity="0.75" TextAlignment="Center" TextTrimming="CharacterEllipsis">
+                <TextBlock.Effect><DropShadowEffect BlurRadius="8" ShadowDepth="1" Opacity="0.8"/></TextBlock.Effect>
+            </TextBlock>
+            <TextBlock x:Name="TLyric" FontSize="15" FontWeight="SemiBold" Margin="0,10,0,0" TextAlignment="Center" TextWrapping="Wrap" MaxHeight="44">
+                <TextBlock.Effect><DropShadowEffect BlurRadius="8" ShadowDepth="1" Opacity="0.9"/></TextBlock.Effect>
+            </TextBlock>
+        </StackPanel>
+    </Grid>
+</Window>

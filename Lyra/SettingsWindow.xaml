@@ -1,0 +1,124 @@
+<Window x:Class="Lyra.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Lyra Ayarları" Width="520" Height="680" WindowStartupLocation="CenterScreen"
+        Background="#141416" Foreground="#EEE" FontFamily="{StaticResource UiFont}" FontSize="13"
+        ResizeMode="CanMinimize">
+    <Window.Resources>
+        <Style TargetType="TextBlock" x:Key="H">
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Opacity" Value="0.55"/>
+            <Setter Property="Margin" Value="4,18,0,8"/>
+        </Style>
+        <Style TargetType="Border" x:Key="Card">
+            <Setter Property="Background" Value="#1F1F23"/>
+            <Setter Property="CornerRadius" Value="12"/>
+            <Setter Property="Padding" Value="16,10"/>
+        </Style>
+        <Style TargetType="CheckBox">
+            <Setter Property="Foreground" Value="#EEE"/>
+            <Setter Property="Margin" Value="0,6"/>
+        </Style>
+        <Style TargetType="RadioButton">
+            <Setter Property="Foreground" Value="#EEE"/>
+            <Setter Property="Margin" Value="0,4,18,4"/>
+        </Style>
+    </Window.Resources>
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="22,10,22,22">
+            <StackPanel Orientation="Horizontal" Margin="0,8,0,0">
+                <Image x:Name="Logo" Width="40" Height="40"/>
+                <StackPanel Margin="12,0,0,0" VerticalAlignment="Center">
+                    <TextBlock Text="Lyra" FontSize="22" FontWeight="Bold"/>
+                    <TextBlock Text="Windows için müzik adası" Opacity="0.6"/>
+                </StackPanel>
+            </StackPanel>
+
+            <TextBlock Style="{StaticResource H}" Text="ADA"/>
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <CheckBox x:Name="CbIsland" Content="Ekranın üstünde adayı göster"/>
+                    <StackPanel Orientation="Horizontal" Margin="0,6">
+                        <TextBlock Text="Şekil:" Width="70" VerticalAlignment="Center"/>
+                        <RadioButton x:Name="RbFloating" Content="Yüzen (iPhone gibi)" GroupName="shape"/>
+                        <RadioButton x:Name="RbClassic" Content="Klasik (kenara yapışık)" GroupName="shape"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="0,6">
+                        <TextBlock Text="Boyut:" Width="70" VerticalAlignment="Center"/>
+                        <Slider x:Name="SlScale" Minimum="0.8" Maximum="1.4" Width="260" TickFrequency="0.1" IsSnapToTickEnabled="True" VerticalAlignment="Center"/>
+                        <TextBlock x:Name="TbScale" Margin="10,0,0,0" VerticalAlignment="Center"/>
+                    </StackPanel>
+                    <CheckBox x:Name="CbAllMonitors" Content="Tüm monitörlerde göster (ada ve ritim ışığı)"/>
+                    <CheckBox x:Name="CbFullscreen" Content="Oyun / tam ekran videoda o monitörde gizle"/>
+                </StackPanel>
+            </Border>
+
+            <TextBlock Style="{StaticResource H}" Text="RİTİM IŞIĞI"/>
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <CheckBox x:Name="CbGlow" Content="Müzik çalarken ekran kenarları ritimle yansın"/>
+                    <StackPanel Orientation="Horizontal" Margin="0,6">
+                        <TextBlock Text="Şiddet:" Width="70" VerticalAlignment="Center"/>
+                        <Slider x:Name="SlGlow" Minimum="0.2" Maximum="1.5" Width="260" VerticalAlignment="Center"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+
+            <TextBlock Style="{StaticResource H}" Text="MASAÜSTÜ"/>
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <CheckBox x:Name="CbDesktop" Content="Masaüstünde plak göster (sürükleyip taşıyabilirsiniz)"/>
+                    <StackPanel Orientation="Horizontal" Margin="0,6">
+                        <TextBlock Text="Stil:" Width="70" VerticalAlignment="Center"/>
+                        <RadioButton x:Name="RbTurntable" Content="Pikap" GroupName="dstyle"/>
+                        <RadioButton x:Name="RbAura" Content="Aura" GroupName="dstyle"/>
+                    </StackPanel>
+                    <CheckBox x:Name="CbDesktopLyrics" Content="Altında şarkı sözünü göster"/>
+                </StackPanel>
+            </Border>
+
+            <TextBlock Style="{StaticResource H}" Text="ŞARKI SÖZLERİ"/>
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="0,6">
+                        <TextBlock Text="Stil:" Width="70" VerticalAlignment="Center"/>
+                        <RadioButton x:Name="RbLines" Content="Satırlar" GroupName="lstyle"/>
+                        <RadioButton x:Name="RbBig" Content="Büyük kelimeler" GroupName="lstyle"/>
+                        <RadioButton x:Name="RbStars" Content="Yıldızlar: takımyıldız" GroupName="lstyle"/>
+                        <RadioButton x:Name="RbStarsRandom" Content="Yıldızlar: rastgele" GroupName="lstyle"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="0,6">
+                        <TextBlock Text="Arka plan:" Width="70" VerticalAlignment="Center"/>
+                        <RadioButton x:Name="RbBgAura" Content="Beyaz şerit" GroupName="lbg"/>
+                        <RadioButton x:Name="RbBgCover" Content="Kapak" GroupName="lbg"/>
+                        <RadioButton x:Name="RbBgBlack" Content="Siyah" GroupName="lbg"/>
+                    </StackPanel>
+                    <Button x:Name="BtnOpenLyrics" Content="Tam ekran sözleri aç" Style="{StaticResource PillButton}" HorizontalAlignment="Left" Margin="0,6" Background="#333"/>
+                </StackPanel>
+            </Border>
+
+            <TextBlock Style="{StaticResource H}" Text="HAVA DURUMU"/>
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <CheckBox x:Name="CbWeather" Content="Adada hava durumunu göster"/>
+                    <StackPanel Orientation="Horizontal" Margin="0,6">
+                        <TextBlock Text="Şehir:" Width="70" VerticalAlignment="Center"/>
+                        <TextBox x:Name="TbCity" Width="200" Padding="6,4" Background="#2A2A2F" Foreground="White" BorderBrush="#444" CaretBrush="White"/>
+                        <Button x:Name="BtnCity" Content="Uygula" Style="{StaticResource PillButton}" Margin="8,0,0,0"/>
+                        <TextBlock x:Name="TbCityStatus" Margin="10,0,0,0" VerticalAlignment="Center" Opacity="0.7"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+
+            <TextBlock Style="{StaticResource H}" Text="GENEL"/>
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <CheckBox x:Name="CbStartup" Content="Windows açılınca Lyra'yı başlat"/>
+                    <TextBlock TextWrapping="Wrap" Opacity="0.55" Margin="0,8,0,4" FontSize="12"
+                               Text="Spotify, Apple Music, YouTube (Chrome/Edge/Firefox) ve Windows medya oynatıcısıyla çalışır. Şarkı sözleri LRCLIB'den, hava durumu Open-Meteo'dan gelir. Hesap yok, takip yok."/>
+                </StackPanel>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</Window>
