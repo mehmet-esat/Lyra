@@ -25,7 +25,7 @@ Inspired by the Mac app [Needle](https://needlemac.com); code, name and artwork 
 
 Lyra listens to Windows' own media system, so it works out of the box with **Spotify, Apple Music, YouTube in your browser (Chrome, Edge, Firefox) and Windows Media Player**.
 
-### 🏝️ The island
+### The island
 A small black pill at the top centre of your screen.
 - **Idle:** clock and weather
 - **Playing:** spinning album cover and bars that move with the music
@@ -34,7 +34,7 @@ A small black pill at the top centre of your screen.
 - Pops open for a few seconds when a new song starts
 - Two shapes: **Floating** (like an iPhone) and **Classic** (attached to the screen edge)
 
-### ✨ Full-screen lyrics
+### Full-screen lyrics
 Lyrics synced to the song (from [LRCLIB](https://lrclib.net)). Styles:
 - **Lines:** the current line grows, the rest fade back
 - **Big words:** the line appears word by word
@@ -48,13 +48,13 @@ Backgrounds:
 
 A big clock sits on top; controls and volume at the bottom hide when the mouse stops. The volume slider changes the playing app's own volume (Spotify, Chrome…), not your whole PC. The screen won't go to sleep while lyrics are open.
 
-### 🌈 Beat glow
+### Beat glow
 While music plays, the edges of your screen glow with the beat. Colours come from the album cover and slowly flow around the screen.
 
-### 💿 Desktop record
+### Desktop record
 A spinning turntable, or an aura glowing around the cover, sitting on your desktop. Drag it anywhere; double-click to play or pause.
 
-### 🖥️ Multi-monitor and game-friendly
+### Multi-monitor and game-friendly
 - The island and beat glow run separately on every monitor, including mixed scaling (e.g. 4K + 1440p).
 - Windows open on the monitor of the island you clicked.
 - If a game or full-screen video is running on a monitor, the island and glow switch off there by themselves.

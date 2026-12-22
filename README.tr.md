@@ -25,7 +25,7 @@ Mac uygulaması [Needle](https://needlemac.com)'dan esinlenildi; kod, ad ve gör
 
 Lyra, Windows'un medya sistemini dinler. Bu yüzden **Spotify, Apple Music, tarayıcıdaki YouTube (Chrome, Edge, Firefox) ve Windows Medya Oynatıcısı** ile ek ayar gerekmeden çalışır.
 
-### 🏝️ Ada
+### Ada
 Ekranın üst ortasında duran küçük siyah bir hap.
 - **Boştayken:** saat ve hava durumu
 - **Müzik çalarken:** dönen kapak ve müzikle oynayan çubuklar
@@ -34,7 +34,7 @@ Ekranın üst ortasında duran küçük siyah bir hap.
 - Yeni şarkı başlayınca birkaç saniyeliğine kendiliğinden açılır
 - İki şekli var: **Yüzen** (iPhone gibi) ve **Klasik** (ekranın kenarına yapışık)
 
-### ✨ Tam ekran şarkı sözleri
+### Tam ekran şarkı sözleri
 Şarkıyla eşzamanlı akan sözler ([LRCLIB](https://lrclib.net)'ten). Stiller:
 - **Satırlar:** o anki satır büyür, diğerleri soluklaşır
 - **Büyük kelimeler:** satır kelime kelime ekrana gelir
@@ -48,13 +48,13 @@ Arka plan seçenekleri:
 
 Üstte büyük bir saat, altta fare durunca kaybolan kontroller ve ses ayarı var. Söz ekranı açıkken ekran kararmaz.
 
-### 🌈 Ritim ışığı
+### Ritim ışığı
 Müzik çalarken ekranın kenarları ritimle yanar. Renkler albüm kapağından çıkarılır ve ekranın çevresinde yavaşça akar.
 
-### 💿 Masaüstü plağı
+### Masaüstü plağı
 Masaüstünde duran, dönen bir pikap ya da kapağın etrafında parlayan bir aura. Sürükleyip istediğin yere koyabilirsin; çift tıklarsan şarkıyı oynatır ya da duraklatır.
 
-### 🖥️ Çoklu monitör ve oyun dostu
+### Çoklu monitör ve oyun dostu
 - Ada ve ritim ışığı her monitörde ayrı çalışır; farklı ölçekli (ör. 4K + 1440p) monitörleri destekler.
 - Pencereler, tıkladığın adanın monitöründe açılır.
 - Bir monitörde oyun ya da tam ekran video açıksa, o monitörde ada ve ışık kendiliğinden söner.
